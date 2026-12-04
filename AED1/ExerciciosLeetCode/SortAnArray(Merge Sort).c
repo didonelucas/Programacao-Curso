@@ -40,9 +40,9 @@ void mergeSort(int *nums, int *aux, int inicio, int fim){
         return;
     }
     int meio = (inicio + fim) / 2;
-    mergeSort(nums, aux, inicio, meio);
-    mergeSort(nums, aux, meio + 1, fim);
-    merge(nums, aux, inicio, fim);
+    mergeSort(nums, aux, inicio, meio); //Divide e ordena a esquerda
+    mergeSort(nums, aux, meio + 1, fim); //Divide e ordena a direita
+    merge(nums, aux, inicio, fim);  //Intercalo as partes
 }
 
 int* sortArray(int* nums, int numsSize, int* returnSize) {
